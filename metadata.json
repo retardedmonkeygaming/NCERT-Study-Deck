@@ -1,0 +1,6 @@
+{
+  "name": "NCERT Desk",
+  "description": "Local-first, offline-capable study and document archive workspace for CBSE NCERT students in Classes 8 to 12.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
